@@ -1,6 +1,6 @@
 # Springs
 
-* ## Hito 0 - 28/04/2016 - Formación del grupo, preparación del entorno de trabajo, reparto de roles del equipo.
+ ## Hito 0 - 28/04/2016 - Formación del grupo, preparación del entorno de trabajo, reparto de roles del equipo.
 * ## Hito 1 - 05/05/2016 - Planificación, realización del tutorial gvNIX Quick Start Application, reparto de tareas para los componentes del grupo.
 * ## Hito 2 - 19/05/2016 - 
 
