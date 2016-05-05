@@ -1,13 +1,12 @@
 # Springs
 
-* Hito 1 - > 06/05/2016
+* Hito 0 - 
+* Hito 1 - 05/05/2016
+* Hito 2 - 19/05/2016
 
+* Entrega final - > 02/06/2016
 
-* Hito 2 - > 15/05/2016
-
-* Hito 3 - > 25/05/2016
-
-* Hito 4 -> 30/05/2016
+* Recuperación -> 09/06/2016
 
 # Equipo de trabajo
 
