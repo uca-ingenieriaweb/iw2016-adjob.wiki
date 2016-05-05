@@ -1,0 +1,1 @@
+![Logo Universidad de Cádiz](http://economicas.uca.es/logo.jpg)
