@@ -20,3 +20,14 @@ Enlace a los documentos (sólo lectura):
 
 -Analisis: https://docs.google.com/document/d/1iVjjNszHmRWJ0FbSWwMgDAIfnNwYyPJ1D-rIfqNuTQk/edit?usp=sharing
 
+Enlaces a los diagramas (solo lectura):
+
+-Modelo de datos: https://drive.google.com/file/d/0B7AO5yDreWkcTVdFTER6R0I2V0E/view?usp=sharing
+
+-Diagrama de robustez: https://drive.google.com/file/d/0ByV4H04lSQhVSE5UeGNWdmpBLWs/view?usp=sharing
+
+-Modelo Entidad-Relacion: https://drive.google.com/file/d/0ByV4H04lSQhVUlZ6ZlNTaXRGSVU/view?usp=sharingç
+
+-Caso de uso: https://drive.google.com/file/d/0ByV4H04lSQhVdy1lbWFPNWtQU1k/view?usp=sharing
+
+
