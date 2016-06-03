@@ -16,6 +16,6 @@ Enlace a los documentos (sólo lectura):
 
 -[Documento de implementación](https://docs.google.com/document/d/1wojH6tPxYUsne4yHvaqlhaMHY-o4MVvAwDhmaKPNgCk/edit?usp=sharing)
 
--[Documento de pruebas]https://docs.google.com/document/d/1d1gARV242szAQ0p4Td9BZ_E34mr0mr-a_0ajLDS2jaQ/edit?usp=sharing
+-[Documento de pruebas](https://docs.google.com/document/d/1d1gARV242szAQ0p4Td9BZ_E34mr0mr-a_0ajLDS2jaQ/edit?usp=sharing)
 
 -[Documento de implantación](https://docs.google.com/document/d/1Bj4CwVCRZ0cuS1ZSBeHdOr-FenuNDQnYX17HNcmkuDQ/edit?usp=sharing)
